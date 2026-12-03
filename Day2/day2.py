@@ -1,6 +1,6 @@
 const_str = 'roygbv'
 
-with open ("day2_input.txt",'r') as file:
+with open ('input.txt','r') as file:
     items = [line.strip() for line in file]
     items=list(items[0])
 
@@ -53,8 +53,8 @@ def rearrange(items):
     return(r+v+b+g+y+o)
    
         
-print(distance(items, const_str))
-print(distance(rearrange(items), const_str))
+print(distance(items, const_str)) #solution to Part 1
+print(distance(rearrange(items), const_str)) #solution to Part 2
 
 
 
