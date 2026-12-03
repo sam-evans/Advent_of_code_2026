@@ -1,6 +1,6 @@
 with open ('input.txt','r') as file:
     grid = [list(line.strip()) for line in file]
-#print(grid)
+
 
 #rules: 
 # for something to be a square, all 4 sides must be equal
@@ -19,7 +19,6 @@ rows = len(grid)
 cols = len(grid[0])
 squares = 0
 for row in range(rows):
-    #print(row)
     
     for j in range(cols):
         start_tree = ()
@@ -27,10 +26,8 @@ for row in range(rows):
         for col in range(j,cols):
             if not start_tree and grid[row][j]=='#': #no tree found yet
                 start_tree=(row,j)
-                #print(start_tree)
-                #print(start_tree,col)
+ 
                 continue
-            #print(col,j)
             if start_tree:
                 if grid[row][col]=="#": # we found second #!
                     print(start_tree,col)
@@ -41,14 +38,6 @@ for row in range(rows):
                         continue
                     
                     if grid[start_tree[0]+col_dist][start_tree[1]]=='#' and grid[row+col_dist][col]=='#': #check 2 other direction once we find second '#' for perfect square, grid[row+dist][old col] of first '#' and grid[row+dist][col]
-                        #print(grid[start_tree[0]+col_dist][start_tree[1]])
-                        #print(grid[row+col_dist][col])
-                        
-                        print(start_tree)
-                        print(col,j)
-                        print(row,col)
-                        print(start_tree[0]+col_dist, start_tree[1])
-                        print(row+col_dist,col)
                         squares+=1
                     
     
