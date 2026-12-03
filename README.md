@@ -8,7 +8,7 @@ Solutions for [Advent of Code 2026](https://adventofcode.com) written in **Pytho
 | :-: | :--- | :-: |
 | 01 | Day 1: Dusty Shed (https://adventofcode.com/2026/day/1) | ⭐⭐ |
 | 02 | Day 2: Fulminating Farmland (https://adventofcode.com/2026/day/2) | ⭐⭐ |
-| 03 | Day 3: Foggy Forest (https://adventofcode.com/2026/day/3) |   | 
+| 03 | Day 3: Foggy Forest (https://adventofcode.com/2026/day/3) |⭐ | 
 
 ## 🚀 Running Solutions
 
