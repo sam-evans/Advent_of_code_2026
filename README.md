@@ -1,6 +1,6 @@
 # 🎄 Advent of Code 2026
 
-Solutions for [Advent of Code 2026](https://adventofcode.com) written in **Python** (and TypeScript).
+Solutions for [Advent of Code 2026](https://adventofcode.com) written in **Python**.
 
 ## 📊 Progress
 
