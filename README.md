@@ -22,7 +22,7 @@ Solutions for [Advent of Code 2026](https://adventofcode.com) written in **Pytho
 
 3. Run a solution:
    ```bash
-   python day1/day1.py
+   python day1/solution.py
    ```
 
 ## ⚠️ Note on Puzzle Inputs
