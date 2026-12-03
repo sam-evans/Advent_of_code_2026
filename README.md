@@ -7,8 +7,8 @@ Solutions for [Advent of Code 2026](https://adventofcode.com) written in **Pytho
 | Day | Puzzle | Stars | Solution | Notes / Approach |
 | :-: | :--- | :-: | :-: | :--- |
 | 01 | [Day 1 Title](https://adventofcode.com/day/1) | ⭐⭐ | [Code](./day01/) | *e.g., Hash map / sorting* |
-| 02 | [Day 2 Title](https://adventofcode.com/day/2) | ☆☆ | [Code](./day02/) | |
-| 03 | [Day 3 Title](https://adventofcode.com/day/3) | ☆☆ | [Code](./day03/) | |
+| 02 | [Day 2 Title](https://adventofcode.com/day/2) | ⭐⭐ | [Code](./day02/) | |
+| 03 | [Day 3 Title](https://adventofcode.com/day/3) | ⭐⭐ | [Code](./day03/) | |
 
 *(Add rows as you progress through December)*
 
