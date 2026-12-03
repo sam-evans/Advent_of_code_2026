@@ -1,7 +1,7 @@
 from collections import Counter
 
 
-with open ("day1_input.txt", "r") as file:
+with open ("input.txt", "r") as file:
     items = [line.strip() for line in file]
 def most_common(items):
     i=1
