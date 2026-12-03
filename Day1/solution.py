@@ -35,7 +35,7 @@ def least_common(items):
 
 
 
-#print("Part 1 ans: {}".format(most_common(items)))
+print("Part 1 ans: {}".format(most_common(items)))
 print("Part 2 ans: {}".format(least_common(items)))
 
 
