@@ -27,4 +27,4 @@ Solutions for [Advent of Code 2026](https://adventofcode.com) written in **Pytho
 
 ## ⚠️ Note on Puzzle Inputs
 
-Per [Advent of Code's guidelines](https://adventofcode.com/about), puzzle inputs and problem texts are not included in this repository. Make sure `input.txt` is listed in your `.gitignore` file.
+Per [Advent of Code's guidelines](https://adventofcode.com/about), puzzle inputs and problem texts are not included in this repository. Puzzle inputs in this repository have been altered and DO NOT represent actual puzzle inputs provided by Advent of Code
