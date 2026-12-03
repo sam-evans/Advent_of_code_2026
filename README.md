@@ -14,15 +14,15 @@ Solutions for [Advent of Code 2026](https://adventofcode.com) written in **Pytho
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com
-   cd Advent-of-Code
+   git clone https://github.com/sam-evans/Advent_of_code_2026.git
+   cd Advent_of_code_2026
    ```
 
 2. Place your puzzle input inside the corresponding day's folder as `input.txt`.
 
 3. Run a solution:
    ```bash
-   python day01/solution.py
+   python day1/day1.py
    ```
 
 ## ⚠️ Note on Puzzle Inputs
